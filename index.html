@@ -1,20 +1,37 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Coffee Shop</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
   </head>
+
   <body>
     <!-- Navbar -->
     <nav class="navbar navbar-expand-lg bg-light fixed-top">
       <div class="container-fluid">
         <a class="navbar-brand" href="#">
-          <img src="/assets/images/logo.png" alt="Logotipo Cafeteria Cofee CSS">
+          <img
+            src="/assets/images/logo.png"
+            alt="Logotipo Cafeteria Cofee CSS"
+          />
         </a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
           <span class="navbar-toggler-icon"></span>
         </button>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -33,13 +50,669 @@
             </li>
           </ul>
           <form class="d-flex" role="search">
-            <input class="form-control me-2" type="search" placeholder="Pesquisar" aria-label="Pesquisar"/>
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Pesquisar"
+              aria-label="Pesquisar"
+            />
             <button class="btn btn-primary" type="submit">Buscar</button>
           </form>
         </div>
       </div>
     </nav>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <main>
+      <!-- Carousel -->
+      <header id="carousel-coffee" class="carousel slide" data-bs-ride="false">
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carousel-coffee"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carousel-coffee"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carousel-coffee"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=761&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100"
+              alt="grãos de café"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>A melhor experiência gastronômica de café</h5>
+              <p>
+                Você vai experienciar os melhores cafés do Brasil e do mundo.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1534986136417-89b28be6a379?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100"
+              alt="Frente da cafeteria"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Um ambiente pensado para você e sua família</h5>
+              <p>
+                Nosso restaurante foi pensado para te fornecer um ambiente
+                confortável, tranquilo e leve.
+              </p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=871&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="d-block w-100"
+              alt="Preparação do café"
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Os melhores grãos</h5>
+              <p>
+                Trabalhamos com ingredientes selecionados, da melhor qualidade,
+                do jeito que você merece.
+              </p>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carousel-coffee"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carousel-coffee"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </header>
+
+      <!-- Quote -->
+      <figure>
+        <blockquote class="blockquote">
+          <h3 class="fw-lighter text-center fst-italic mt-5">
+            "O amor é um café da manhã numa segunda."
+          </h3>
+        </blockquote>
+        <figcaption class="blockquote-footer text-center">
+          <cite title="Source Title">Coffee Shop</cite>
+        </figcaption>
+      </figure>
+
+      <!-- About Cards -->
+      <section id="about" class="container mt-5">
+        <div class="row">
+          <div class="col-lg-6 col-md-12">
+            <div class="card mb-3" style="max-width: 540px">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1673545518947-ddf3240090b1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Y29mZmVlfGVufDB8MXwwfHx8MA%3D%3D"
+                    class="img-fluid rounded-start"
+                    alt="Café expresso"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Somos apaixonados por café</h5>
+                    <h6 class="card-subtittle text-muted mb-3">
+                      Acreditamos que o café pode mudar o (seu) mundo
+                    </h6>
+                    <p class="card-text">
+                      Loren ipsum dolor sit amet, consectetur adipiscing elit.
+                      Sed do eiusmod tempor incididunt ut labore et dolore magna
+                      aliqua.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 col-md-12">
+            <div class="card mb-3" style="max-width: 540px">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1674327105076-36c4419864cf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGNvZmZlZXxlbnwwfDF8MHx8fDA%3D"
+                    class="img-fluid rounded-start"
+                    alt="Café expresso"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Equipe premium de baristas</h5>
+                    <h6 class="card-subtittle text-muted mb-3">
+                      Profissionais especializados para levar o melhor do café
+                      até a sua mesa
+                    </h6>
+                    <p class="card-text">
+                      Loren ipsum dolor sit amet, consectetur adipiscing elit.
+                      Sed do eiusmod tempor incididunt ut labore et dolore magna
+                      aliqua.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu -->
+      <section id="menu" class="container mt-5 mb-5">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              id="espresso-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#espresso-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="espresso-tab-pane"
+              aria-selected="true"
+            >
+              Expressos
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="cappuccinos-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#cappuccinos-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="cappuccinos-tab-pane"
+              aria-selected="false"
+            >
+              Cappuccinos
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="iced-coffee-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#Iced-coffee-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="Iced-coffee-tab-pane"
+              aria-selected="false"
+            >
+              Gelados
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="specials-coffee-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#specials-coffee-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="specials-coffee-tab-pane"
+              aria-selected="false"
+            >
+              Especiais
+            </button>
+          </li>
+        </ul>
+        <div class="tab-content" id="coffeesTabContent">
+          <div
+            class="tab-pane fade show active"
+            id="espresso-tab-pane"
+            role="tabpanel"
+            aria-labelledby="espresso-tab"
+            tabindex="0"
+          >
+            <!-- Coffee Cards -->
+            <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1553742198-6eea5ac42a24?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGVzcHJlc3NvJTIwY29mZmVlfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café pronto e servido na xicará."
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café Expresso 01</h5>
+                    <p class="card-text">R$ 20,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1524686788093-aa1f9c0f7c4f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGVzcHJlc3NvJTIwY29mZmVlfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café expresso sendo preparado pela maquina."
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café expresso 02</h5>
+                    <p class="card-text">R$ 22,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1664142638093-9a78da96c425?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGVzcHJlc3NvJTIwY29mZmVlfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="café expresso pronto"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café expresso 03</h5>
+                    <p class="card-text">R$ 25,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1726743853561-f8b2b24510e6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTN8fGVzcHJlc3NvJTIwY29mZmVlfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café expresso sendo servido na xicará"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café expresso 04</h5>
+                    <p class="card-text">R$ 8,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1509785307050-d4066910ec1e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZXNwcmVzc28lMjBjb2ZmZWV8ZW58MHwwfDB8fHww"
+                    class="card-img-top"
+                    alt="Café expresso sendo servido na xicará"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café expresso 05</h5>
+                    <p class="card-text">R$ 10,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1561336420-a616047f0a97?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjR8fGVzcHJlc3NvJTIwY29mZmVlfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café expresso sendo servido na xicará"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café expresso 06</h5>
+                    <p class="card-text">R$ 13,00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="cappuccinos-tab-pane"
+            role="tabpanel"
+            aria-labelledby="cappuccinos-tab"
+            tabindex="0"
+          >
+            <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1674327105074-46dd8319164b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2FwcHVjY2lub3xlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cappuccino"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cappuccino 01</h5>
+                    <p class="card-text">R$ 20,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1506372023823-741c83b836fe?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FwcHVjY2lub3xlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cappuccino"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cappuccino 02</h5>
+                    <p class="card-text">R$ 22,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1503240778100-fd245e17a273?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8Y2FwcHVjY2lub3xlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cappuccino"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cappuccino 03</h5>
+                    <p class="card-text">R$ 25,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1462917882517-e150004895fa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2FwcHVjY2lub3xlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cappuccino"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cappuccino 04</h5>
+                    <p class="card-text">R$ 8,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1502462041640-b3d7e50d0662?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2FwcHVjY2lub3xlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cappuccino"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cappuccino 05</h5>
+                    <p class="card-text">R$ 10,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1503481766315-7a586b20f66d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Y2FwcHVjY2lub3xlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cappuccino"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Cappuccino 06</h5>
+                    <p class="card-text">R$ 13,00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="Iced-coffee-tab-pane"
+            role="tabpanel"
+            aria-labelledby="Iced-coffee-tab"
+            tabindex="0"
+          >
+            <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1671088575920-09f2a5970574?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aWNlZCUyMGNvZmZlZXxlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Cafés gelados"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café gelado 01</h5>
+                    <p class="card-text">R$ 20,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aWNlZCUyMGNvZmZlZXxlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Café gelado"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café gelado 02</h5>
+                    <p class="card-text">R$ 22,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1579888071069-c107a6f79d82?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8aWNlZCUyMGNvZmZlZXxlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Café gelado"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café gelado 03</h5>
+                    <p class="card-text">R$ 25,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1641659736749-8bbae305e475?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aWNlZCUyMGNvZmZlZXxlbnwwfDB8MHx8fDA%3D"
+                    class="card-img-top"
+                    alt="Café gelado"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café gelado 04</h5>
+                    <p class="card-text">R$ 8,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1620360289986-d9e73a6f475b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGljZWQlMjBjb2ZmZWV8ZW58MHwwfDB8fHww"
+                    class="card-img-top"
+                    alt="Café gelado"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café gelado 05</h5>
+                    <p class="card-text">R$ 10,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1595930070797-e603b47cfa87?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGljZWQlMjBjb2ZmZWV8ZW58MHwwfDB8fHww"
+                    class="card-img-top"
+                    alt="Café gelado"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café gelado 06</h5>
+                    <p class="card-text">R$ 13,00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="specials-coffee-tab-pane"
+            role="tabpanel"
+            aria-labelledby="specials-coffee-tab"
+            tabindex="0"
+          >
+            <div class="row row-cols-1 row-cols-md-3 g-4 mt-3">
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1509785307050-d4066910ec1e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3BlY2lhbCUyMGNvZmZlZSUyMHByZW1pdW18ZW58MHwwfDB8fHww"
+                    class="card-img-top"
+                    alt="Café especial"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café especial 01</h5>
+                    <p class="card-text">R$ 20,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1582252852999-5ca546037481?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHNwZWNpYWwlMjBjb2ZmZWUlMjBwcmVtaXVtfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café especial"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café especial 02</h5>
+                    <p class="card-text">R$ 22,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://plus.unsplash.com/premium_photo-1733317435318-531c85f0f00a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHNwZWNpYWwlMjBjb2ZmZWUlMjBwcmVtaXVtfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café especial"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café especial 03</h5>
+                    <p class="card-text">R$ 25,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1537287510405-9eb8a57f1e34?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzl8fHNwZWNpYWwlMjBjb2ZmZWUlMjBwcmVtaXVtfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café especial"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café especial 04</h5>
+                    <p class="card-text">R$ 8,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1604497051809-896c56554ccd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTJ8fHNwZWNpYWwlMjBjb2ZmZWUlMjBwcmVtaXVtfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café especial"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café especial 05</h5>
+                    <p class="card-text">R$ 10,00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="col">
+                <div class="card card-menu">
+                  <img
+                    src="https://images.unsplash.com/photo-1775871030062-e7db92d6e052?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjB8fHNwZWNpYWwlMjBjb2ZmZWUlMjBwcmVtaXVtfGVufDB8MHwwfHx8MA%3D%3D"
+                    class="card-img-top"
+                    alt="Café especial"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Café especial 06</h5>
+                    <p class="card-text">R$ 13,00</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Local -->
+      <section id="local" class="container text-center mb-5">
+        <!-- Button modal -->
+        <button
+          type="button"
+          class="btn btn-primary"
+          data-bs-toggle="modal"
+          data-bs-target="#localModal"
+        >
+          Quero conhecer o Coffee Shop
+        </button>
+
+        <!-- Modal -->
+        <div
+          class="modal fade"
+          id="localModal"
+          tabindex="-1"
+          aria-labelledby="localModalLabel"
+          aria-hidden="true"
+        >
+          <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+              <div class="modal-header">
+                <h1 class="modal-title fs-5" id="localModalLabel">
+                  Estamos te esperando!
+                </h1>
+                <button
+                  type="button"
+                  class="btn-close"
+                  data-bs-dismiss="modal"
+                  aria-label="Close"
+                ></button>
+              </div>
+              <div class="modal-body">
+                <p>
+                  Te esperando na Rua Santos Dummond, n. 213 - Jd. Abreu
+                  Neves.<br />São Paulo - SP
+                </p>
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7314.394707171199!2d-46.65906922479487!3d-23.561354478799835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1785887582963!5m2!1spt-BR!2sbr"
+                  width="100%"
+                  height="450"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                ></iframe>
+              </div>
+              <div class="modal-footer">
+                <button
+                  type="button"
+                  class="btn btn-secondary"
+                  data-bs-dismiss="modal"
+                >
+                  Fechar
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+     <footer class="text-center bg-dark p-5 mt-5 text-light">
+      <img width="80" src="/assets/images/logo.png" alt="Logotipo Coffee Shop">
+      <p class="mt-2 mb-0 fw-bold">
+        Coffee Shop | Transformando sua experiência com café
+      </p>
+      <p>(11) 98111-1111</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
   </body>
 </html>
